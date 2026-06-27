@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+    <title></title>
+    <link rel="stylesheet" href="Project.css">
+</head>
+
+<body>
+    <div class="container bixbox">
+
+        <div class="boxSize space">
+            <div class="item-1">
+                <label for="size">ขนาดวัตถุ (เมตร)</label>
+            </div>
+            <div class="item-2">
+                <input type="number" id="size" placeholder="ตัวอย่าง : 1 เมตร"><br>
+            </div><br>
+
+            <div class="item-3">
+                <label>จำนวน Milsdot</label><br>
+            </div>
+            <div class="item-4">
+                <input type="number" id="Mils" placeholder="ตัวอย่าง : 4 Mils">
+            </div><br>
+
+            <div>
+                <button id="calculate" onclick="toResult()">คำนวณค่า</button>
+            </div><br><br>
+
+            <div id="reSult" class="item-5"></div>
+        </div>
+    </div>
+    <script src="Project.js"></script>
+</body>
+
+
+</html>
